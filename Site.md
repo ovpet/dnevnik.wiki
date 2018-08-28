@@ -13,3 +13,4 @@
 ***
 * https://habr.com/search/?target_type=posts&q=%5Bbem%5D&order_by=date
 * https://habr.com/search/?target_type=posts&q=%5B%D0%91%D0%AD%D0%9C%5D&order_by=date
+* https://www.google.ru/search?q=habr+BEM&newwindow=1&hl=ru&source=lnt&tbs=lr:lang_1ru&lr=lang_ru&sa=X&ved=0ahUKEwjz6PbnzJDdAhVKBywKHflOB_sQpwUIHw&biw=1280&bih=562
