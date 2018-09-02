@@ -18,6 +18,7 @@
 ## Canvas
 * https://github.com/robhawkes/google-bouncing-balls
 * [rawkes.com](http://rawkes.com/foundationcanvas)
+* [LibCanvas Javascript Framework](https://github.com/theshock/libcanvas) и [на хабре](https://habr.com/search/?target_type=posts&q=%5Blibcanvas%5D&order_by=date)
 
 ## Google
 * [Web Font Loader](https://github.com/typekit/webfontloader) [(Google)](https://developers.google.com/speed/libraries/#web-font-loader)
