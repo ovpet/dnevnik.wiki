@@ -9,5 +9,7 @@
 3. Config 
 * https://www.dokuwiki.org/start?id=ru:config
 * https://www.dokuwiki.org/ru:plugin:config
-4. Plugins
+4. Highlighter Plugins
 * [SyntaxHighlighter4](https://github.com/crazy-max/dokuwiki-plugin-syntaxhighlighter4) [DWiki](https://www.dokuwiki.org/plugin:syntaxhighlighter4)
+* [SyntaxHighlighter3](https://github.com/crazy-max/dokuwiki-plugin-syntaxhighlighter3) [DWiki](https://www.dokuwiki.org/plugin:syntaxhighlighter3)
+* [The Manual SyntaxHighlighter 3.0.90](https://github.com/syntaxhighlighter/syntaxhighlighter/wiki)
