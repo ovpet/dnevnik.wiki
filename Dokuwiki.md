@@ -13,3 +13,6 @@
 * [SyntaxHighlighter4](https://github.com/crazy-max/dokuwiki-plugin-syntaxhighlighter4) [DWiki](https://www.dokuwiki.org/plugin:syntaxhighlighter4)
 * [SyntaxHighlighter3](https://github.com/crazy-max/dokuwiki-plugin-syntaxhighlighter3) [DWiki](https://www.dokuwiki.org/plugin:syntaxhighlighter3)
 * [The Manual SyntaxHighlighter 3.0.90](https://github.com/syntaxhighlighter/syntaxhighlighter/wiki)
+5. Charts
+* [Google Chart Plugin](https://github.com/splitbrain/dokuwiki-plugin-gchart) [DWiki](https://www.dokuwiki.org/plugin:gchart)
+* [flowchartjs Plugin](https://github.com/adrai/flowchart.js) [DWiki](https://www.dokuwiki.org/plugin:flowchartjs)
