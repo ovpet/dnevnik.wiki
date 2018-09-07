@@ -4,6 +4,15 @@
 * https://github.com/GeSHi/geshi-1.0
 * https://github.com/GeSHi/geshi-1.0/wiki
 ## Dokuwiki
+### Current
+* https://www.dokuwiki.org/plugin:navbox
+* https://www.dokuwiki.org/plugin:pagelist
+* https://www.dokuwiki.org/plugin:data
+* https://www.dokuwiki.org/plugins?plugintag=maps#extension__table
+* https://www.dokuwiki.org/plugin:pycode
+* https://www.dokuwiki.org/plugin:photogallery
+* [List syntax plugins](https://www.dokuwiki.org/plugins?plugintype=1#extension__table)
+***
 1. https://www.splitbrain.org/projects
 2. https://www.dokuwiki.org/template
 3. Config 
