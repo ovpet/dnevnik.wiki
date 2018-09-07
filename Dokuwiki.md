@@ -4,7 +4,7 @@
 * https://github.com/GeSHi/geshi-1.0
 * https://github.com/GeSHi/geshi-1.0/wiki
 ## Dokuwiki
-### Current
+0. Current
 * https://www.dokuwiki.org/plugin:navbox
 * https://www.dokuwiki.org/plugin:pagelist
 * https://www.dokuwiki.org/plugin:data
