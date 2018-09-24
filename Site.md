@@ -22,5 +22,12 @@
 * [Canvas-hub на хабре](https://habr.com/hub/canvas/)
 * [Руководство по Canvas на developer.mozilla.org](https://developer.mozilla.org/ru/docs/Web/API/Canvas_API/Tutorial)
 
+## Tree.js
+* [Mr.doob](https://github.com/mrdoob)
+  * [html editor](https://github.com/mrdoob/htmleditor) [Simple editor for messing around](https://mrdoob.com/projects/htmleditor/)
+* [tree.js](https://github.com/mrdoob/three.js)
+  * [tree.js-Wiki](https://github.com/mrdoob/three.js/wiki)
+  * [tree.js-Wiki-Getting Started](https://github.com/mrdoob/three.js/wiki/Getting-Started)
+
 ## Google
 * [Web Font Loader](https://github.com/typekit/webfontloader) [(Google)](https://developers.google.com/speed/libraries/#web-font-loader)
