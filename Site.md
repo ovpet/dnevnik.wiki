@@ -28,6 +28,8 @@
 * [tree.js](https://github.com/mrdoob/three.js)
   * [tree.js-Wiki](https://github.com/mrdoob/three.js/wiki)
     * [tree.js-Wiki-Getting Started](https://github.com/mrdoob/three.js/wiki/Getting-Started)
+  * [GUI Tools with Three.js](https://github.com/mrdoob/three.js/wiki/GUI-Tools-with-Three.js)
+* [(WebGL) How to Enable Native OpenGL in your Browser (Windows)](http://www.geeks3d.com/20130611/webgl-how-to-enable-native-opengl-in-your-browser-windows/)
 
 ## Google
 * [Web Font Loader](https://github.com/typekit/webfontloader) [(Google)](https://developers.google.com/speed/libraries/#web-font-loader)
