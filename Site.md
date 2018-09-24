@@ -34,6 +34,7 @@
 ## Node.js
 * [Node.js](https://github.com/nodejs/node)
 * [Node-RED Nodes](https://github.com/node-red/node-red-nodes) - collection of nodes for [Node-RED](https://nodered.org/)
+  * [Node-RED BPi fork](https://github.com/BPI-SINOVOIP/node-red)
 
 ## Google
 * [Web Font Loader](https://github.com/typekit/webfontloader) [(Google)](https://developers.google.com/speed/libraries/#web-font-loader)
