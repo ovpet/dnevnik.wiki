@@ -30,6 +30,8 @@
     * [tree.js-Wiki-Getting Started](https://github.com/mrdoob/three.js/wiki/Getting-Started)
   * [GUI Tools with Three.js](https://github.com/mrdoob/three.js/wiki/GUI-Tools-with-Three.js)
 * [(WebGL) How to Enable Native OpenGL in your Browser (Windows)](http://www.geeks3d.com/20130611/webgl-how-to-enable-native-opengl-in-your-browser-windows/)
+* [Node.js](https://github.com/nodejs/node)
+* [Node-RED Nodes](https://github.com/node-red/node-red-nodes) - collection of nodes for [Node-RED](https://nodered.org/)
 
 ## Google
 * [Web Font Loader](https://github.com/typekit/webfontloader) [(Google)](https://developers.google.com/speed/libraries/#web-font-loader)
