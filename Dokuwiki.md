@@ -15,6 +15,7 @@
 ***
 1. https://www.splitbrain.org/projects
 2. https://www.dokuwiki.org/template
+* [textmate@dokuwiki.tmbundle](https://github.com/textmate/dokuwiki.tmbundle)
 3. Config 
 * https://www.dokuwiki.org/start?id=ru:config
 * https://www.dokuwiki.org/ru:plugin:config
