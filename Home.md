@@ -5,7 +5,6 @@
 2. https://masonry.desandro.com/ (https://github.com/metafizzy)
  * draggable layouts - https://packery.metafizzy.co/
  * https://isotope.metafizzy.co/
- * ...
 3. carousel - https://sorgalla.com/jcarousel/ (https://sorgalla.com/jcarousel/dist/)
 
 ## Всё о МЭШ
