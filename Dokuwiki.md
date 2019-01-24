@@ -14,7 +14,7 @@
 * https://www.dokuwiki.org/plugin:gh
 * [List syntax plugins](https://www.dokuwiki.org/plugins?plugintype=1#extension__table)
 ***
-1. https://www.splitbrain.org/projects
+1. https://www.splitbrain.org/projects  [(github.com)](https://github.com/splitbrain?tab=repositories)
 2. https://www.dokuwiki.org/template
 * [textmate@dokuwiki.tmbundle](https://github.com/textmate/dokuwiki.tmbundle)
 3. Config 
