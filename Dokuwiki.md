@@ -11,6 +11,7 @@
 * https://www.dokuwiki.org/plugins?plugintag=maps#extension__table
 * https://www.dokuwiki.org/plugin:pycode
 * https://www.dokuwiki.org/plugin:photogallery
+* https://www.dokuwiki.org/plugin:gh
 * [List syntax plugins](https://www.dokuwiki.org/plugins?plugintype=1#extension__table)
 ***
 1. https://www.splitbrain.org/projects
