@@ -1,0 +1,4 @@
+### MODX EVO by Dmi3yy
+> Evolution CMS requires PHP >= 5.6
+* [форк CMF MODX Evolution](http://modx.com.ua/)
+* [modx.evo.custom v1.4.7](https://github.com/dmi3yy/modx.evo.custom/tree/1.4.7)
