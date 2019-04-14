@@ -3,6 +3,8 @@
 ## Bootstrap
 * [Bootstrap](https://github.com/twbs/bootstrap/)
 * [normalize.css](https://github.com/necolas/normalize.css/)
+* [одностраничник на Bootstrap 4](https://habr.com/ru/company/ruvds/blog/350758/)
+* [50+ лучших дополнений к Bootstrap](https://habr.com/ru/company/dataart/blog/258301/)
 * [Material design theme for Bootstrap 3 and 4](https://github.com/FezVrasta/bootstrap-material-design)
 * [Сравнение Material Design CSS фреймворков](https://habr.com/ru/post/351432/)
 * [Surface - A Material Design CSS only framework](https://github.com/mildrenben/surface)
