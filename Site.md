@@ -12,6 +12,7 @@
 ***
 * [Ken Wheeler](http://kenwheeler.github.io/)
 ***
+* [WP bootstrap-basic](https://github.com/Rundiz-WP/bootstrap-basic/tree/v1.1)
 ## Ya BEM
 * https://github.com/bem
 * https://tech.yandex.ru/bem/
