@@ -51,3 +51,4 @@
 
 ## Google
 * [Web Font Loader](https://github.com/typekit/webfontloader) [(Google)](https://developers.google.com/speed/libraries/#web-font-loader)
+* [Google запустила домены для быстрого создания документов](https://habr.com/ru/post/427987/)
