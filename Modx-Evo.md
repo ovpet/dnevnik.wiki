@@ -10,3 +10,8 @@
 
 ### habr
 * [Создание модулей для MODX Evolution в 2017 для самых маленьких](https://habr.com/ru/post/336182/)
+
+### Михаил Сазанов
+* [MODxTesting](https://github.com/sazanof/testing/tree/1.b3) ([jQuery dynamic quizzes](https://github.com/jewlofthelotus/SlickQuiz))
+* [SyntaxHighlighter](https://github.com/sazanof/modxsh) [modx.im](http://modx.im/blog/triks/4920.html)
+* [Widget: EvoCommunity](https://github.com/sazanof/EvoCommunity)
