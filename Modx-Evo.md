@@ -5,8 +5,11 @@
 * [Extras-Evolution](https://github.com/extras-evolution)
 
 ### Evolution CMS
-* [Evolution CMS](https://evo.im/)
+* [Evolution CMS](https://evo.im/) [github --> Evolution CMS](https://github.com/evolution-cms/evolution)
 * [Документация по Evolution CMS](http://docs.evo.im/)
+
+### Ефимов
+* [Уроки MODx](http://web-grafika.pro/verstka-saita-uchebnye-kursy/sozdanie-sajta-na-modx.php)
 
 ### habr
 * [Создание модулей для MODX Evolution в 2017 для самых маленьких](https://habr.com/ru/post/336182/)
