@@ -3,6 +3,14 @@
 ## JS
 * [Учебник “jQuery для начинающих”](https://anton.shevchuk.name/jquery-book/)[(Github)](https://github.com/AntonShevchuk/jquery-for-beginners)
 * [Стек JavaScript с нуля](https://github.com/verekia/js-stack-from-scratch)
+
+
+## Node.js
+* [Node.js](https://github.com/nodejs/node)
+* [Node-RED Nodes](https://github.com/node-red/node-red-nodes) - collection of nodes for [Node-RED](https://nodered.org/)
+  * [Node-RED BPi fork](https://github.com/BPI-SINOVOIP/node-red)
+* [Создание приложений React](https://github.com/facebook/create-react-app)
+
 ## Bootstrap
 * [Bootstrap](https://github.com/twbs/bootstrap/)
 * [normalize.css](https://github.com/necolas/normalize.css/)
@@ -44,11 +52,6 @@
     * [tree.js-Wiki-Getting Started](https://github.com/mrdoob/three.js/wiki/Getting-Started)
   * [GUI Tools with Three.js](https://github.com/mrdoob/three.js/wiki/GUI-Tools-with-Three.js)
 * [(WebGL) How to Enable Native OpenGL in your Browser (Windows)](http://www.geeks3d.com/20130611/webgl-how-to-enable-native-opengl-in-your-browser-windows/)
-
-## Node.js
-* [Node.js](https://github.com/nodejs/node)
-* [Node-RED Nodes](https://github.com/node-red/node-red-nodes) - collection of nodes for [Node-RED](https://nodered.org/)
-  * [Node-RED BPi fork](https://github.com/BPI-SINOVOIP/node-red)
 
 ## Google
 * [Web Font Loader](https://github.com/typekit/webfontloader) [(Google)](https://developers.google.com/speed/libraries/#web-font-loader)
