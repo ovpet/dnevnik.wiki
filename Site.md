@@ -2,6 +2,7 @@
 1. https://webformyself.com/top-plaginov-jquery-plagin-tooltipster/
 ## JS
 * [Учебник “jQuery для начинающих”](https://anton.shevchuk.name/jquery-book/)[(Github)](https://github.com/AntonShevchuk/jquery-for-beginners)
+* [Стек JavaScript с нуля](https://github.com/verekia/js-stack-from-scratch)
 ## Bootstrap
 * [Bootstrap](https://github.com/twbs/bootstrap/)
 * [normalize.css](https://github.com/necolas/normalize.css/)
