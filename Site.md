@@ -1,7 +1,10 @@
 ## Статьи по сайтостроению
 1. https://webformyself.com/top-plaginov-jquery-plagin-tooltipster/
+2. [PHP для начинающих](https://anton.shevchuk.name/php/)
 ## JS
+* [Современный учебник JavaScript](https://learn.javascript.ru/)
 * [Учебник “jQuery для начинающих”](https://anton.shevchuk.name/jquery-book/)[(Github)](https://github.com/AntonShevchuk/jquery-for-beginners)
+* [jQuery для всех ](https://anton.shevchuk.name/jquery/)
 * [Стек JavaScript с нуля](https://github.com/verekia/js-stack-from-scratch)
 
 
