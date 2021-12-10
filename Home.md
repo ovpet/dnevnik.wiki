@@ -6,6 +6,7 @@
  * draggable layouts - https://packery.metafizzy.co/
  * https://isotope.metafizzy.co/
 3. carousel - https://sorgalla.com/jcarousel/ (https://sorgalla.com/jcarousel/dist/)
+4. rPGP - https://github.com/rpgp/rpgp
 
 ## Всё о МЭШ
 1. https://www.mos.ru/city/projects/mesh/
