@@ -7,6 +7,7 @@
  * https://isotope.metafizzy.co/
 3. carousel - https://sorgalla.com/jcarousel/ (https://sorgalla.com/jcarousel/dist/)
 4. rPGP - https://github.com/rpgp/rpgp
+5. Animate.css - https://github.com/animate-css/animate.css
 
 ## Всё о МЭШ
 1. https://www.mos.ru/city/projects/mesh/
