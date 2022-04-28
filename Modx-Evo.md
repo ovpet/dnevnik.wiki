@@ -1,5 +1,5 @@
 ### Evo CMF Community
-> Evolution CMS requires PHP >= 7.4
+> Evolution CMS requires PHP >= 7.3
 * [Evo CMF-Community](https://github.com/evocms-community)
 * [Evolution CE 1.4.18](https://github.com/evocms-community/evolution/releases/tag/1.4.18)
 * [Evo CMS (ru)](https://evocms.ru/)
